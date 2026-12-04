@@ -226,7 +226,7 @@ class MGFIM(nn.Module):
         return enhanced_feature
 
 
-class EViT_ResUNet3D(nn.Module):
+class HGM_UNet3D(nn.Module):
     def __init__(self, input_ch=1, output_ch=1, init_feats=32):
         super(EViT_ResUNet3D, self).__init__()
 
